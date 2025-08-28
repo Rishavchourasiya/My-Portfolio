@@ -234,9 +234,9 @@ body {
 
 .skills-track {
   display: flex;
-  gap: 20px; /* 👈 This creates the gap between cards */
+  gap: 20px;
   width: max-content;
-  animation: scroll-left 25s linear infinite;
+  animation: scroll-left 25s linear infinite; /* slowed down */
 }
 
 @keyframes scroll-left {
@@ -244,9 +244,10 @@ body {
     transform: translateX(0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translateX(-50%); /* moves only half (duplicate content covers loop) */
   }
 }
+
 
 .skill-card {
   background: #ffffff;
